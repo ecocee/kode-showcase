@@ -17,8 +17,36 @@
         "githubUrl": "https://github.com/cyberkutti-iedc"
       },
       "kodeVersion": "0.3.11",
-      "tags": ["cli", "dotenv", "devops"],
+      "tags": [
+        "cli",
+        "dotenv",
+        "devops"
+      ],
       "approved": false,
+      "submittedAt": "2026-12-09"
+    },
+    {
+      "id": "kodelens",
+      "name": "KodeLens",
+      "description": "Single-binary codebase scanner, interactive dependency X-Ray, and context-aware AI architect (Ollama or cloud LLM) built in Kode.",
+      "category": "developer-tools",
+      "repoUrl": "https://github.com/ess-achu/kodelens",
+      "screenshotUrl": "/images/kodelens.png",
+      "screenshotAlt": "Screenshot of KodeLens interactive dependency graph and AI architect UI",
+      "contributor": {
+        "name": "Swaraj E S",
+        "githubUsername": "ess-achu",
+        "githubUrl": "https://github.com/ess-achu"
+      },
+      "kodeVersion": "0.3.11",
+      "tags": [
+        "cli",
+        "visualization",
+        "ai",
+        "concurrency",
+        "http"
+      ],
+      "approved": true,
       "submittedAt": "2026-12-09"
     }
   ]
