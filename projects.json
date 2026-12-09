@@ -13,8 +13,8 @@
       "screenshotAlt": "Terminal output of envdiff checking .env against .env.example",
       "contributor": {
         "name": "Sreeraj V Rajesh",
-        "githubUsername": "sreerajvrajesh",
-        "githubUrl": "https://github.com/sreerajvrajesh"
+        "githubUsername": "cyberkutti-iedc",
+        "githubUrl": "https://github.com/cyberkutti-iedc"
       },
       "kodeVersion": "0.3.11",
       "tags": ["cli", "dotenv", "devops"],
