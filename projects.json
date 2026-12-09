@@ -2,5 +2,24 @@
   "$schema": "./schema/showcase.schema.json",
   "repository": "https://github.com/ecocee/kode-showcase",
   "updatedAt": "2026-12-09",
-  "projects": []
+  "projects": [
+    {
+      "id": "envdiff",
+      "name": "envdiff",
+      "description": "Fast CLI utility written in Kode that compares .env against .env.example and reports missing keys before deployment.",
+      "category": "cli-utilities",
+      "repoUrl": "https://github.com/ecocee/envdiff",
+      "screenshotUrl": "/images/envdiff.svg",
+      "screenshotAlt": "Terminal output of envdiff checking .env against .env.example",
+      "contributor": {
+        "name": "Sreeraj V Rajesh",
+        "githubUsername": "sreerajvrajesh",
+        "githubUrl": "https://github.com/sreerajvrajesh"
+      },
+      "kodeVersion": "0.3.11",
+      "tags": ["cli", "dotenv", "devops"],
+      "approved": false,
+      "submittedAt": "2026-12-09"
+    }
+  ]
 }

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" fill="none">
+  <rect width="960" height="540" fill="#111214" />
+  <rect x="48" y="44" width="864" height="452" rx="8" fill="#16181C" stroke="#262930" stroke-width="1.5" />
+  <line x1="48" y1="88" x2="912" y2="88" stroke="#262930" stroke-width="1" />
+  <text x="72" y="72" fill="#A1A7B3" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600">
+    envdiff — Terminal
+  </text>
+  <text x="888" y="72" text-anchor="end" fill="#7B2FBE" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">
+    KODE v0.3.11
+  </text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16">
+    <text x="76" y="136" fill="#ECEEF2"><tspan fill="#F5A623">$</tspan> kode build src/main.kode --release -o envdiff</text>
+    <text x="76" y="168" fill="#8B949E">Built envdiff (295 KB native binary)</text>
+
+    <text x="76" y="220" fill="#ECEEF2"><tspan fill="#F5A623">$</tspan> ./envdiff .env.example .env</text>
+    <text x="76" y="256" fill="#FF8A4C">missing 2 key(s) in .env:</text>
+    <text x="76" y="286" fill="#E4E6EB">  - DATABASE_URL</text>
+    <text x="76" y="314" fill="#E4E6EB">  - JWT_SECRET</text>
+
+    <text x="76" y="370" fill="#ECEEF2"><tspan fill="#F5A623">$</tspan> ./envdiff .env.example .env.prod</text>
+    <text x="76" y="404" fill="#7EE787">ok: all 12 keys present in .env.prod</text>
+  </g>
+</svg>
