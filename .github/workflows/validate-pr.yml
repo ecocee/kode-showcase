@@ -1,0 +1,37 @@
+name: Validate Showcase PR
+
+on:
+  pull_request:
+    paths:
+      - "projects.json"
+      - "images/**"
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate projects.json
+        run: |
+          python3 - << 'EOF'
+          import json, os
+
+          with open("projects.json") as f:
+              data = json.load(f)
+
+          allowed = {"applications", "developer-tools", "libraries", "cli-utilities", "experiments"}
+          seen = set()
+
+          for p in data.get("projects", []):
+              pid = p["id"]
+              assert pid not in seen, f"Duplicate id: {pid}"
+              seen.add(pid)
+              assert p["category"] in allowed, f"Invalid category in {pid}"
+              assert p["repoUrl"].startswith("https://github.com/"), f"Invalid repoUrl in {pid}"
+              shot = p.get("screenshotUrl", "")
+              if shot.startswith("/images/"):
+                  path = shot.lstrip("/")
+                  assert os.path.isfile(path), f"Missing screenshot file: {path}"
+
+          print(f"Validated {len(seen)} project(s).")
+          EOF

@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["repository", "updatedAt", "projects"],
+  "properties": {
+    "repository": { "type": "string", "format": "uri" },
+    "updatedAt": { "type": "string" },
+    "projects": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "description",
+          "category",
+          "repoUrl",
+          "contributor",
+          "kodeVersion",
+          "tags",
+          "approved",
+          "submittedAt"
+        ],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "name": { "type": "string", "minLength": 2, "maxLength": 60 },
+          "description": { "type": "string", "minLength": 10, "maxLength": 220 },
+          "category": {
+            "type": "string",
+            "enum": [
+              "applications",
+              "developer-tools",
+              "libraries",
+              "cli-utilities",
+              "experiments"
+            ]
+          },
+          "repoUrl": { "type": "string", "pattern": "^https://github\\.com/" },
+          "demoUrl": { "type": "string", "format": "uri" },
+          "screenshotUrl": { "type": "string" },
+          "screenshotAlt": { "type": "string" },
+          "contributor": {
+            "type": "object",
+            "required": ["name", "githubUsername", "githubUrl"],
+            "properties": {
+              "name": { "type": "string" },
+              "githubUsername": { "type": "string" },
+              "githubUrl": { "type": "string", "pattern": "^https://github\\.com/" }
+            }
+          },
+          "kodeVersion": { "type": "string" },
+          "tags": { "type": "array", "items": { "type": "string" }, "maxItems": 5 },
+          "approved": { "type": "boolean" },
+          "submittedAt": { "type": "string" }
+        }
+      }
+    }
+  }
+}
